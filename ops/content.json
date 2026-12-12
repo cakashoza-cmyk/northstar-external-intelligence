@@ -1,0 +1,747 @@
+{
+ "signals": [
+  {
+   "id": "N01",
+   "domain": "Policy & liquidity",
+   "priority": "High",
+   "title": "Rate hike plus tighter liquidity is lifting marginal funding costs",
+   "summary": "Repo {{repo_mpc}} after {{hike_bp}} ({{repo_mpc@}}). Average daily net LAF absorption fell from {{laf_oct}} (Oct) to {{laf_nov}} (Nov); 3-month CP averaged {{cp3m}} vs {{cp3m_prev}} in the prior policy period.",
+   "horizon": "1–4 months",
+   "confidence": "Medium",
+   "confidenceReason": "Policy action and money-market averages are primary RBI data; the transmission to borrowers is inference, and daily liquidity data is not available here.",
+   "status": "Evidence + hypothesis · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] RBI raised the policy repo rate by {{hike_bp}} to {{repo_mpc}}; SDF {{sdf}}, MSF and Bank Rate {{msf}}.",
+     "src": "S1",
+     "ind": "repo_mpc"
+    },
+    {
+     "text": "[EVIDENCE] Cross-check from RBI homepage (automated): policy repo rate {{repo_live}}, SDF {{sdf_live}}.",
+     "src": null,
+     "ind": "repo_live"
+    },
+    {
+     "text": "[EVIDENCE] Average daily net LAF absorption: {{laf_oct}} in Oct 2026 → {{laf_nov}} in Nov 2026. WACR averaged {{wacr_spread}} above repo since the October policy.",
+     "src": "S2",
+     "ind": "laf_nov"
+    },
+    {
+     "text": "[EVIDENCE] Averages since the October policy: 3M CP {{cp3m}} (was {{cp3m_prev}}), 3M CD {{cd3m}} (was {{cd3m_prev}}), 3M T-bill {{tb3m}}.",
+     "src": "S2",
+     "ind": "cp3m"
+    },
+    {
+     "text": "[EVIDENCE] T-bill cut-offs at the last auction: 91-day {{tb91}}, 182-day {{tb182}}, 364-day {{tb364}}; call money range {{call_range}} (as on {{tb91@}}).",
+     "src": null,
+     "ind": "tb91"
+    },
+    {
+     "text": "[EVIDENCE] Weighted average lending rate on fresh rupee loans rose {{walr_fresh_bp}} in Oct 2026 after the 25 bp October hike.",
+     "src": "S2",
+     "ind": "walr_fresh_bp"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Wholesale short-term rates are rising faster than the repo itself and policy pass-through is still arriving, so lending-rate resets will keep reaching floating-rate and working-capital borrowers through the next two quarters.",
+   "forecast": "[FORECAST — MCIE F2, F3; open, not scored] A further 25 bp hike on 5 Feb 2027, then a pause; liquidity moves to net deficit for part of Jan–Mar 2027. No probability is assigned because nothing back-tested supports one.",
+   "transmission": "Repo ↑ → WALR and wholesale rates ↑ → interest burden on floating-rate limits ↑ → cash-flow cover thins for leveraged borrowers. [MODEL, illustrative hypothetical MSME] DSCR {{dscr_a}} → {{dscr_b}} on a 75 bp rate rise alone.",
+   "decision": "Options for a lender: map floating-rate exposure by repricing date; stress DSCR at +25 and +50 bp; track the CD/CP spread over repo as an early funding-stress read.",
+   "invalidation": "Net LAF absorption recovers above the October level, CP/CD rates fall back toward the prior-period averages, or the MPC pauses with CPI falling.",
+   "unknowns": [
+    "Daily LAF series (no machine-readable primary source wired in)",
+    "MIBOR/OIS curve (no free primary source)"
+   ]
+  },
+  {
+   "id": "N02",
+   "domain": "Banking / funding",
+   "priority": "High",
+   "title": "Credit is growing faster than deposits; the funding gap is widening",
+   "summary": "Bank credit grew {{credit_yoy}} y/y against deposits at {{deposit_yoy}} (fortnight to {{credit_yoy@}}): a {{cd_gap_bp}} gap vs {{cd_gap_prev_bp}} a year earlier.",
+   "horizon": "30–180 days",
+   "confidence": "Medium",
+   "confidenceReason": "Primary RBI data for the level and gap; the funding-cost consequence is inference.",
+   "status": "Evidence + hypothesis · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] Credit {{credit_yoy}} and deposits {{deposit_yoy}} y/y as on 15 Nov 2026; the gap widened to {{cd_gap_bp}} from {{cd_gap_prev_bp}} in the year-ago fortnight.",
+     "src": "S2",
+     "ind": "credit_yoy"
+    },
+    {
+     "text": "[EVIDENCE — SECONDARY] Later vintage reported by Financial Express (citing RBI data): credit {{credit_yoy_nov30}} and deposits {{deposit_yoy_nov30}} as of 30 Nov. Not directly comparable: RBI moved to month-end reporting from Dec 2025.",
+     "src": "S21",
+     "ind": "credit_yoy_nov30"
+    },
+    {
+     "text": "[EVIDENCE] Sectoral deployment to 31 Oct 2026: non-food credit {{nonfood_credit}}; industry {{industry_credit}}; services {{services_credit}} (NBFCs, trade and commercial real estate cited as buoyant); personal loans {{personal_credit}}; agriculture {{agri_credit}}.",
+     "src": "S5",
+     "ind": "nonfood_credit"
+    },
+    {
+     "text": "[EVIDENCE] System CRAR {{crar}} and LCR {{lcr}} (Sep 2026) — buffers are currently adequate.",
+     "src": "S2",
+     "ind": "crar"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] If the gap persists, banks compete harder for deposits and lean on wholesale funding, raising marginal cost and tightening credit appetite at the margin, especially for smaller and weaker borrowers.",
+   "forecast": "[FORECAST — MCIE F6; open] Credit growth slows from about 20% to 17% or below by Jun 2027. No probability assigned.",
+   "transmission": "Gap persists → deposit pricing and CD/CP issuance ↑ → marginal funding cost ↑ → loan pricing and risk appetite adjust → access to working capital tightens for marginal MSMEs.",
+   "decision": "Options: compare peer deposit growth and CD dependence from published bank results; track the fortnightly gap; review concentration in fast-growing segments.",
+   "invalidation": "Deposit growth accelerates, the gap narrows for two consecutive reporting dates, or credit growth slows without a funding-rate rise.",
+   "unknowns": [
+    "Bank-by-bank deposit and CD data",
+    "Credit utilisation by borrower tier"
+   ]
+  },
+  {
+   "id": "N03",
+   "domain": "Inflation",
+   "priority": "High",
+   "title": "Headline CPI has moved above the 6% tolerance band; Nov print pending",
+   "summary": "Latest CPI (OECD, from MoSPI): {{cpi_oecd}} for {{cpi_oecd@}}. RBI projects Q3 FY27 at {{rbi_cpi_q3}} and Q4 at {{rbi_cpi_q4}}. November CPI is Unknown until released.",
+   "horizon": "1–4 months",
+   "confidence": "Medium",
+   "confidenceReason": "Observed prints are official; the path depends on food, fuel and base effects.",
+   "status": "Evidence · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] Headline CPI {{cpi_oecd}} y/y for {{cpi_oecd@}}; the prior month was {{cpi_oecd_prev}}. RBI describes the October reading as above the upper tolerance level for the first time in two years.",
+     "src": "S1",
+     "ind": "cpi_oecd"
+    },
+    {
+     "text": "[EVIDENCE] Oct 2026 details (secondary copy of the MoSPI release): food {{food_cpi}}; core {{core_cpi}}; Sep 2026 headline {{cpi_sep}}.",
+     "src": "S8",
+     "ind": "food_cpi"
+    },
+    {
+     "text": "[EVIDENCE] RBI projections (its forecast): CPI FY27 {{rbi_cpi_fy27}}, Q3 {{rbi_cpi_q3}}, Q4 {{rbi_cpi_q4}}.",
+     "src": "S1",
+     "ind": "rbi_cpi_q3"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Food and imported input costs drove the spike; if crude stays below its October peak, headline inflation should ease from Jan–Mar 2027.",
+   "forecast": "[FORECAST — MCIE F1; open] Nov and Dec CPI stay at or above 5.8%, then ease; Q4 FY27 average at or below 6.1%. No probability assigned.",
+   "transmission": "CPI above band → less room for MPC to pause → rate-path uncertainty → longer period of elevated borrowing cost.",
+   "decision": "Options: refresh rate-path scenarios when Nov CPI lands; separate food-driven from core-driven moves before drawing policy conclusions.",
+   "invalidation": "Nov and Dec CPI below 5.5% with core easing, or RBI revising its Q3/Q4 path down.",
+   "unknowns": [
+    "November 2026 CPI (release expected 14 Dec 2026 per a secondary calendar; verify at MoSPI)"
+   ]
+  },
+  {
+   "id": "N04",
+   "domain": "Growth & activity",
+   "priority": "Watch",
+   "title": "Activity is strong, but base effects and sowing weakness cloud the read",
+   "summary": "Real GDP grew {{gdp_q2}} in {{gdp_q2@}}; manufacturing PMI {{pmi_mfg}} for {{pmi_mfg@}}; IIP {{iip}} for {{iip@}} on a low base.",
+   "horizon": "3–6 months",
+   "confidence": "Medium",
+   "confidenceReason": "Official first estimates; the IIP print is inflated by a low base and the PMI is a private survey.",
+   "status": "Evidence · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] Real GDP {{gdp_q2}} y/y (first estimate); GVA {{gva_q2}}; manufacturing {{mfg_gva_q2}}; construction {{constr_gva_q2}}; agriculture {{agri_gva_q2}}; mining {{mining_gva_q2}}; gross fixed capital formation {{gfcf_q2}}.",
+     "src": "S3",
+     "ind": "gdp_q2"
+    },
+    {
+     "text": "[EVIDENCE] HSBC/S&P Global manufacturing PMI {{pmi_mfg}} ({{pmi_prev}} in Oct) — private survey, seasonally adjusted.",
+     "src": "S4",
+     "ind": "pmi_mfg"
+    },
+    {
+     "text": "[EVIDENCE] Index of Industrial Production growth {{iip}} for {{iip@}}; the year-ago base was {{iip_base}}.",
+     "src": null,
+     "ind": "iip"
+    },
+    {
+     "text": "[EVIDENCE — SECONDARY] Peak power demand {{power_peak}} in Nov; retail vehicle registrations {{fada_retail}}.",
+     "src": "S25",
+     "ind": "power_peak"
+    },
+    {
+     "text": "[EVIDENCE] Rabi sowing {{rabi_sowing}} vs last year (27 Nov); RBI flags low reservoir levels and El Niño risk to rural demand.",
+     "src": "S2",
+     "ind": "rabi_sowing"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] The economy is late in an expansion with tightening policy: growth peaks and decelerates over the next two to three quarters rather than collapsing.",
+   "forecast": "[FORECAST — RBI projections] real GDP FY27 {{rbi_gdp_fy27}}, Q3 {{rbi_gdp_q3}}, Q4 {{rbi_gdp_q4}}. [MCIE F5; open] Q3 FY27 GDP at or below 7.5%; PMI stays 52–56. No probability assigned.",
+   "transmission": "Strong volumes support collections now; rate and funding tightening act with a lag, so stress is more likely to show up in margins and liquidity before it shows in output.",
+   "decision": "Options: weight leading indicators (PMI new orders, rural work demand, GST) over lagging output prints; check base effects before reading growth as momentum.",
+   "invalidation": "PMI below 50, GDP growth falling sharply below the RBI path, or a sharp turn in power demand.",
+   "unknowns": [
+    "GST collections (not wired in)",
+    "Rural work-demand series (RBI cited a figure; not captured as a dated series here)"
+   ]
+  },
+  {
+   "id": "N05",
+   "domain": "Crude & global conditions",
+   "priority": "Watch",
+   "title": "Crude has fallen from its October peak, but sources disagree on the latest level",
+   "summary": "EIA Brent via FRED: {{brent_eia}} on {{brent_eia@}}. A press report (11 Dec) says Brent fell below US$85. The conflict is UNRESOLVED until the EIA series reaches 11 Dec.",
+   "horizon": "30–90 days",
+   "confidence": "Low",
+   "confidenceReason": "Two sources conflict on the latest price and they cover different dates; the monthly trend is corroborated by RBI.",
+   "status": "Evidence conflict · unresolved",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] EIA Brent spot (via FRED): {{brent_eia}} on {{brent_eia@}}.",
+     "src": null,
+     "ind": "brent_eia"
+    },
+    {
+     "text": "[EVIDENCE] Monthly average of the same series: Oct 2026 {{brent_oct_avg}}; Nov 2026 {{brent_nov_avg}}.",
+     "src": null,
+     "ind": "brent_nov_avg"
+    },
+    {
+     "text": "[EVIDENCE] RBI: Brent front-month prices in Nov were about 6% below September and about 12% below October on average.",
+     "src": "S2",
+     "ind": "rbi_brent_nov"
+    },
+    {
+     "text": "[EVIDENCE — SECONDARY, CONFLICTING] BusinessToday/BBC, 11 Dec: Brent {{brent_press}}, about 35% off the 2026 peak. This date is not yet in the EIA series.",
+     "src": "S20",
+     "ind": "brent_press"
+    },
+    {
+     "text": "[EVIDENCE] USD/INR {{usdinr}} (ECB reference, {{usdinr@}}); broad US dollar index {{usd_broad}}; US 10-year yield {{us10y}}; VIX {{vix}}.",
+     "src": null,
+     "ind": "usdinr"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] The October spike was a geopolitical premium that is unwinding; the level on 11 Dec cannot be set until a primary series covers it.",
+   "forecast": "[FORECAST] None issued: the latest price is itself in dispute and no back-tested model is connected.",
+   "transmission": "Lower crude → softer input costs and CPI pressure → a better path for margins and the current account; a rebound would reverse this. The rupee and global yields add a separate financial-conditions channel.",
+   "decision": "Options: use the monthly averages (not a single day) for sector cost scenarios until the EIA series reaches 11 Dec; re-run when the conflict resolves.",
+   "invalidation": "EIA series for 11 Dec confirms a level well above US$85, or crude re-spikes above the October average.",
+   "unknowns": [
+    "PPAC Indian Basket price (official page is script-rendered and its historical download needs a login; not scraped)",
+    "Brent on 11 Dec from a primary series"
+   ]
+  },
+  {
+   "id": "N06",
+   "domain": "Industry / working capital",
+   "priority": "High",
+   "title": "Input prices are up sharply in textile and plastics chains while selling prices are weak",
+   "summary": "WPI polyester yarn {{wpi_polyester}} y/y and polymers {{wpi_polymers}} ({{wpi_polyester@}}), while the PMI reports output prices at their weakest in 6+ years.",
+   "horizon": "30–90 days",
+   "confidence": "Medium",
+   "confidenceReason": "Official WPI via MoSPI; the squeeze on specific units is inference, not observed borrower data.",
+   "status": "Evidence + hypothesis · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] WPI y/y ({{wpi_polyester@}}): polyester yarn {{wpi_polyester}}; polypropylene/polymers {{wpi_polymers}}; raw cotton {{wpi_cotton}}; HR coil {{wpi_steel}}; coal {{wpi_coal}}.",
+     "src": null,
+     "ind": "wpi_polyester"
+    },
+    {
+     "text": "[EVIDENCE] US deep-sea freight PPI {{freight_ppi}} y/y ({{freight_ppi@}}).",
+     "src": null,
+     "ind": "freight_ppi"
+    },
+    {
+     "text": "[EVIDENCE — PRIVATE SURVEY] S&P Global (1 Dec): new orders grew at the fastest pace since Feb; input-cost inflation at an 11-month low; output prices weakest in more than six years; finished-goods stocks built at the second-fastest pace in about 12 years.",
+     "src": "S4"
+    },
+    {
+     "text": "[NOTE] The PMI measures month-on-month changes while WPI is a y/y figure, so an 11-month-low PMI input-cost reading and a high y/y WPI are not contradictory.",
+     "src": null
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Where costs cannot be passed on, margins compress, inventory and receivables build, and working-capital limits become the binding constraint.",
+   "forecast": "[FORECAST — MCIE F4; open] Stress shifts from margins to funding in textiles, ceramics, brass and small gems units over 3–9 months; scoring needs lender-level SMA data, so it is Unknown from public sources.",
+   "transmission": "Input cost ↑ and weak realisation → EBITDA ↓ → more cash-credit use → cash conversion slows. [MODEL, hypothetical MSME] DSCR {{dscr_b}} → {{dscr_c}} when yarn cost rises 10% with 50% pass-through and ₹1 crore more working capital; {{dscr_d}} after a further 50 bp hike.",
+   "decision": "Options: build sector spread monitors (input vs realisation) for textiles and plastics; test DSCR at 50% and 25% pass-through before renewing limits.",
+   "invalidation": "Yarn and polymer WPI turn down while output prices recover; inventory days fall; collections improve.",
+   "unknowns": [
+    "Realised selling prices by product/grade",
+    "Cash-credit utilisation and stock-statement delays by sector"
+   ]
+  },
+  {
+   "id": "N07",
+   "domain": "Asset quality",
+   "priority": "Watch",
+   "title": "Reported asset quality is at a trough; public data cannot yet show early stress",
+   "summary": "System GNPA {{gnpa}} (Sep 2026) vs {{gnpa_prev}} a year earlier; NNPA {{nnpa}}. Sector-level SMA is Unknown.",
+   "horizon": "6–12 months",
+   "confidence": "Low",
+   "confidenceReason": "Headline ratios are lagging; forward indicators (SMA, slippage, utilisation) are not publicly available at sector level.",
+   "status": "Evidence · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] GNPA {{gnpa}} and NNPA {{nnpa}} for Sep 2026, vs {{gnpa_prev}} GNPA in Sep 2025.",
+     "src": "S2",
+     "ind": "gnpa"
+    },
+    {
+     "text": "[EVIDENCE] FSR (June 2026): GNPA {{gnpa_fsr}} and slippage {{slippage_fsr}} at Mar 2026; baseline projection {{gnpa_fsr_base}} by Mar 2028, adverse scenarios {{gnpa_fsr_adv}} (RBI stress-test projections).",
+     "src": "S7",
+     "ind": "gnpa_fsr"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Lagging NPA ratios hide a turn; slippages and SMA tend to move before GNPA, and funding stress would hit weaker MSMEs first.",
+   "forecast": "[FORECAST — MCIE F7; open] GNPA stays at or below 1.7% to Mar 2027 while slippage rises from 1.2%. No probability assigned.",
+   "transmission": "Margin and funding squeeze → SMA-1/2 ↑ → slippage ↑ → GNPA ↑ with a lag of several quarters.",
+   "decision": "Options: read the Dec 2026 FSR for SMA and sectoral stress when it is published; do not infer a turn from GNPA alone.",
+   "invalidation": "Slippage and SMA fall for two consecutive quarters.",
+   "unknowns": [
+    "December 2026 FSR (not yet published/read)",
+    "SMA by sector",
+    "OBICUS round after Q1 FY27"
+   ]
+  },
+  {
+   "id": "N08",
+   "domain": "Cluster · Surat",
+   "priority": "High",
+   "title": "Surat man-made-fibre textiles: payment constraints and a cost squeeze",
+   "summary": "Reports of weak polyester/viscose yarn demand and payment constraints in Surat (Oct 2026); upstream polyester yarn WPI is {{wpi_polyester}} y/y.",
+   "horizon": "30–180 days",
+   "confidence": "Low",
+   "confidenceReason": "One secondary report plus national WPI; no cluster-level credit or payment data.",
+   "status": "Evidence (secondary) + hypothesis",
+   "evidence": [
+    {
+     "text": "[EVIDENCE — SECONDARY] Fibre2Fashion (14 Oct 2026): polyester and viscose yarn face persistent payment issues and weak demand in Surat.",
+     "src": "S19"
+    },
+    {
+     "text": "[EVIDENCE] Polyester yarn WPI {{wpi_polyester}} y/y, cotton {{wpi_cotton}} ({{wpi_polyester@}}).",
+     "src": null,
+     "ind": "wpi_polyester"
+    },
+    {
+     "text": "[EVIDENCE] RBI sectoral data cites ‘textiles’ among industries with robust y/y credit growth (31 Oct 2026).",
+     "src": "S5"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Credit growth into a cost-squeezed, payment-delayed cluster raises the risk of weaker receivable quality and renewal stress.",
+   "forecast": "[FORECAST] None: no cluster-level back-tested data.",
+   "transmission": "Yarn cost ↑ + delayed customer payments → receivable days ↑ → bank limits drawn → stock/book-debt cover weakens.",
+   "decision": "Options: collect payment-delay and stock-statement data directly from borrowers; review limits where receivable days are extending.",
+   "invalidation": "Yarn prices fall and payment cycles shorten in later trade reports.",
+   "unknowns": [
+    "Cluster-level receivable ageing",
+    "Bank exposure by sub-segment"
+   ]
+  },
+  {
+   "id": "N09",
+   "domain": "Cluster · Morbi",
+   "priority": "High",
+   "title": "Morbi ceramics: shut capacity and a price-led shift to branded makers",
+   "summary": "Industry estimate: about {{morbi_units}} of units shut and FY27 exports seen down about 40%; Morbi price increases were {{morbi_price}}.",
+   "horizon": "30–180 days",
+   "confidence": "Low",
+   "confidenceReason": "Industry estimate via press; Morbi price data is a single report.",
+   "status": "Evidence (secondary) + hypothesis",
+   "evidence": [
+    {
+     "text": "[EVIDENCE — SECONDARY] BusinessLine (29 Oct 2026): about {{morbi_units}} of units shut; FY27 exports seen falling about 40% to roughly ₹12,000 crore (industry estimate).",
+     "src": "S16",
+     "ind": "morbi_units"
+    },
+    {
+     "text": "[EVIDENCE — SECONDARY] Mint (11 Dec 2026): price increases {{morbi_price}}; a branded peer reported Q2 volume +10%.",
+     "src": "S17",
+     "ind": "morbi_price"
+    },
+    {
+     "text": "[EVIDENCE] LNG (Asia) cost index y/y {{lng_asia}} ({{lng_asia@}}).",
+     "src": null,
+     "ind": "lng_asia"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS — INFERENCE] Higher gas and logistics costs plus export disruption are pushing smaller makers out while branded players gain share; gas dependence is an inference from industry structure, not a sourced figure.",
+   "forecast": "[FORECAST] None issued.",
+   "transmission": "Export loss + cost increases → utilisation ↓ → working-capital stress in small units → consolidation toward branded and larger players.",
+   "decision": "Options: separate exposure to small export-oriented units from branded/large makers; verify utilisation and gas cost directly.",
+   "invalidation": "Export orders recover, closed units reopen, or price increases hold without volume loss.",
+   "unknowns": [
+    "Gas cost series for Morbi",
+    "Unit-level utilisation",
+    "Bank exposure by unit size"
+   ]
+  },
+  {
+   "id": "N10",
+   "domain": "Cluster · Jamnagar",
+   "priority": "Watch",
+   "title": "Jamnagar brass: the latest sourced data is from June 2026 — STALE",
+   "summary": "A June 2026 report described exports down about 30%, capacity around 70% and scrap costs up 30–40%. No later sourced datapoint — treat as stale.",
+   "horizon": "Unknown",
+   "confidence": "Insufficient evidence",
+   "confidenceReason": "The only source is more than five months old and secondary.",
+   "status": "Stale evidence · needs refresh",
+   "evidence": [
+    {
+     "text": "[EVIDENCE — SECONDARY, STALE] Financial Express (23 Jun 2026): exports {{jamnagar_exp}}, capacity about 70%, scrap costs +30–40%, bank-limit access described as difficult.",
+     "src": "S18",
+     "ind": "jamnagar_exp"
+    },
+    {
+     "text": "[EVIDENCE] Base-metals index (aluminium, copper, zinc in ₹) {{nonferrous}} y/y ({{nonferrous@}}).",
+     "src": null,
+     "ind": "nonferrous"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Metal-cost inflation and export weakness still weigh on the cluster, but this cannot be confirmed from current data.",
+   "forecast": "[FORECAST] None issued.",
+   "transmission": "Scrap/metal cost ↑ → working-capital need ↑ → limit access tightens → utilisation ↓.",
+   "decision": "Options: obtain a current cluster read before drawing any conclusion.",
+   "invalidation": "A current source showing recovery in exports and capacity use.",
+   "unknowns": [
+    "Any datapoint after June 2026"
+   ]
+  },
+  {
+   "id": "N11",
+   "domain": "Cluster · Diamonds & LGD",
+   "priority": "Watch",
+   "title": "Gems & jewellery: headline export jump rests on timing; lab-grown prices are falling",
+   "summary": "G&J exports {{gj_exports_oct}} in Oct (+34% y/y, a Diwali-timing base); LGD polished exports {{lgd_polished}} while price per carat is lower year-to-date.",
+   "horizon": "30–180 days",
+   "confidence": "Low",
+   "confidenceReason": "Industry-body data relayed by a secondary outlet; one month of data.",
+   "status": "Evidence (secondary) + hypothesis",
+   "evidence": [
+    {
+     "text": "[EVIDENCE — SECONDARY] GJEPC via Textile Value Chain (9 Nov 2026): G&J exports {{gj_exports_oct}} in Oct 2026 (+34% y/y on a Diwali-timing base); Apr–Oct +7.3%; UAE −10.3%.",
+     "src": "S14",
+     "ind": "gj_exports_oct"
+    },
+    {
+     "text": "[EVIDENCE] LGD polished exports {{lgd_polished}}; LGD price per carat 66.3 vs 71.0 year-to-date (falling).",
+     "src": "S14",
+     "ind": "lgd_polished"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Volume growth with falling unit prices points to margin pressure for lab-grown producers; the Oct export jump should not be read as a sustained trend.",
+   "forecast": "[FORECAST] None issued; the November GJEPC report was not available as of 8 Dec.",
+   "transmission": "Price per carat ↓ → margin ↓ → inventory financing need ↑ → borrowing base weakens.",
+   "decision": "Options: use year-to-date data and unit prices, not single-month export growth, when assessing the segment.",
+   "invalidation": "Unit prices stabilise while volumes continue to rise; Apr–Nov exports accelerate.",
+   "unknowns": [
+    "November 2026 GJEPC report",
+    "Rough-diamond import data"
+   ]
+  },
+  {
+   "id": "N12",
+   "domain": "External / trade policy",
+   "priority": "Watch",
+   "title": "US duty on India may rise from {{sec301_now}} to as much as {{sec301_prop}} after a January hearing",
+   "summary": "A Section 301 duty of {{sec301_now}} is reported in force; a rise to {{sec301_prop}} (17% with a trade deal) is proposed. Comments are due 5 Jan 2027, hearing 25 Jan 2027.",
+   "horizon": "2–4 months",
+   "confidence": "Low",
+   "confidenceReason": "Compiled by secondary sources citing USTR/CBP; the outcome depends on negotiations.",
+   "status": "Evidence (secondary) · forecast open",
+   "evidence": [
+    {
+     "text": "[EVIDENCE — SECONDARY] Airlift USA compilation (1 Dec 2026, citing USTR/CBP): {{sec301_now}} Section 301 duty since 24 Jul 2026; proposed {{sec301_prop}}; Section 232 metals 50%.",
+     "src": "S12",
+     "ind": "sec301_now"
+    },
+    {
+     "text": "[EVIDENCE — SECONDARY] Business Standard (26 Nov 2026): proposed 25% Section 301 tariff on India.",
+     "src": "S13",
+     "ind": "sec301_prop"
+    },
+    {
+     "text": "[EVIDENCE — SECONDARY] GTRI via ET (14 Nov): Oct exports {{exports_oct}}, +45.1% y/y, concentrated in five sectors and price-driven.",
+     "src": "S15",
+     "ind": "exports_oct"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Exporters with a high US share (textiles, gems, ceramics) face margin and order risk if the higher duty is applied.",
+   "forecast": "[FORECAST — MCIE F8; open] Decision after the 25 Jan 2027 hearing at 17–25% unless a deal lands; total extra US duty above 10% on most Indian goods by Apr 2027. No probability assigned.",
+   "transmission": "Duty ↑ → export margin ↓ and order deferral → receivable and working-capital stress in US-heavy exporters.",
+   "decision": "Options: identify US-dependent exporters; track USTR notices and any trade-deal text.",
+   "invalidation": "A trade deal that cuts the duty, or USTR withdrawing the proposal.",
+   "unknowns": [
+    "Primary USTR/CBP documents were not read directly; figures are from secondary compilations"
+   ]
+  },
+  {
+   "id": "N13",
+   "domain": "Sectors · Real estate & solar EPC / infra",
+   "priority": "Watch",
+   "title": "Real estate and solar EPC/infra: insufficient evidence in this register",
+   "summary": "Only adjacent evidence is available: construction GVA {{constr_gva_q2}} in Q2 FY27 and RBI noting commercial real estate credit as buoyant. No sourced sales, inventory, receivable or developer-funding data. INSUFFICIENT EVIDENCE.",
+   "horizon": "Unknown",
+   "confidence": "Insufficient evidence",
+   "confidenceReason": "No dated sector-specific source is in the register.",
+   "status": "Insufficient evidence · not a finding",
+   "evidence": [
+    {
+     "text": "[EVIDENCE] Construction GVA {{constr_gva_q2}} y/y and fixed investment {{gfcf_q2}} in Q2 FY27.",
+     "src": "S3",
+     "ind": "constr_gva_q2"
+    },
+    {
+     "text": "[EVIDENCE] RBI lists ‘commercial real estate’ among segments supporting services-credit growth ({{services_credit}}).",
+     "src": "S5",
+     "ind": "services_credit"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] Rapid credit growth in real estate and infrastructure with tightening funding could create stress, but this is untested.",
+   "forecast": "[FORECAST] None.",
+   "transmission": "Funding costs ↑ → developer and EPC cash conversion slows → receivable and project-delay risk.",
+   "decision": "Options: source dated sector data (RERA/sales, payment cycles, MNRE project pipeline) before any view.",
+   "invalidation": "Not applicable until evidence exists.",
+   "unknowns": [
+    "Housing sales and inventory",
+    "Solar EPC payment cycles and order book",
+    "Infra receivables"
+   ]
+  },
+  {
+   "id": "N14",
+   "domain": "Model disagreement",
+   "priority": "Info",
+   "title": "The box regime engine says ‘Stagflation (confirmed)’; observed growth data points elsewhere",
+   "summary": "The regime engine labels the economy {{regime_engine}}, while GDP grew {{gdp_q2}}, PMI is {{pmi_mfg}} and RBI projects growth near {{rbi_gdp_fy27}} for FY27. The label and the evidence disagree.",
+   "horizon": "Ongoing",
+   "confidence": "Low",
+   "confidenceReason": "Model output; no back-test supports either label.",
+   "status": "Model vs evidence · unresolved",
+   "evidence": [
+    {
+     "text": "[MODEL] Regime engine snapshot (11 Dec 2026): {{regime_engine}}.",
+     "src": "S24",
+     "ind": "regime_engine"
+    },
+    {
+     "text": "[EVIDENCE] Real GDP {{gdp_q2}}; manufacturing PMI {{pmi_mfg}}; CPI {{cpi_oecd}}.",
+     "src": null,
+     "ind": "gdp_q2"
+    }
+   ],
+   "hypothesis": "[HYPOTHESIS] ‘Late expansion with tightening policy’ fits current data better than stagflation, because inflation is high but growth is also strong.",
+   "forecast": "[FORECAST] None.",
+   "transmission": "A wrong regime label would mislead sizing and sector tilts built on it.",
+   "decision": "Options: do not use the label for decisions until its inputs are reviewed.",
+   "invalidation": "Growth rolls over sharply while inflation stays high.",
+   "unknowns": [
+    "Whether the engine’s inputs lag the latest releases"
+   ]
+  }
+ ],
+ "industries": [
+  {
+   "name": "Surat MMF textiles",
+   "demand": "Weak yarn demand, payment constraints (Oct, secondary)",
+   "margin": "Cost squeeze: polyester yarn WPI {{wpi_polyester}} y/y",
+   "liquidity": "Pressure",
+   "dot": "red",
+   "question": "Are receivable days and cash-credit use rising?",
+   "evidence": "Secondary + WPI",
+   "pressure": "Elevated"
+  },
+  {
+   "name": "Morbi ceramics",
+   "demand": "~40% of units shut; FY27 exports seen down ~40% (industry estimate)",
+   "margin": "Price increases {{morbi_price}}",
+   "liquidity": "Pressure",
+   "dot": "red",
+   "question": "Is capacity loss concentrated in small export units?",
+   "evidence": "Secondary",
+   "pressure": "Elevated"
+  },
+  {
+   "name": "Jamnagar brass",
+   "demand": "Latest sourced datapoint is June 2026 (exports about −30%) — STALE",
+   "margin": "Scrap +30–40% in June; base metals {{nonferrous}} y/y now",
+   "liquidity": "Unknown",
+   "dot": "amber",
+   "question": "What has changed since June?",
+   "evidence": "Stale secondary",
+   "pressure": "Unknown"
+  },
+  {
+   "name": "Diamonds & lab-grown",
+   "demand": "G&J exports {{gj_exports_oct}} in Oct on a timing base; UAE −10.3%",
+   "margin": "LGD price per carat lower year-to-date",
+   "liquidity": "Watch",
+   "dot": "amber",
+   "question": "Is the export jump sustained once the base normalises?",
+   "evidence": "Secondary",
+   "pressure": "Moderate"
+  },
+  {
+   "name": "Real estate",
+   "demand": "INSUFFICIENT EVIDENCE (sales/inventory not sourced)",
+   "margin": "INSUFFICIENT EVIDENCE",
+   "liquidity": "Unknown",
+   "dot": "grey",
+   "question": "What do dated sales and funding data show?",
+   "evidence": "Insufficient evidence",
+   "pressure": "Unknown"
+  },
+  {
+   "name": "Solar EPC / infra",
+   "demand": "INSUFFICIENT EVIDENCE (order book not sourced); peak power demand {{power_peak}} in Nov",
+   "margin": "INSUFFICIENT EVIDENCE",
+   "liquidity": "Unknown",
+   "dot": "grey",
+   "question": "Are payment cycles and project timelines stretching?",
+   "evidence": "Insufficient evidence",
+   "pressure": "Unknown"
+  }
+ ],
+ "transmission": [
+  {
+   "title": "Rates → borrower cash flow",
+   "detail": "Repo hike and WALR pass-through lift interest burden; wholesale rates (CP/CD) are rising faster than repo [EVIDENCE: S1, S2]. Cash-flow cover thins first for leveraged, floating-rate borrowers [HYPOTHESIS]."
+  },
+  {
+   "title": "Funding gap → credit availability",
+   "detail": "Credit growth exceeds deposit growth by {{cd_gap_bp}} [EVIDENCE]. If deposit competition rises, marginal funding cost and risk appetite adjust [HYPOTHESIS]."
+  },
+  {
+   "title": "Input costs → working capital",
+   "detail": "WPI input prices are sharply higher y/y in textile and plastics chains while output prices are weak [EVIDENCE: PMI, WPI]. Squeezed margins translate into inventory and receivable build [HYPOTHESIS]."
+  },
+  {
+   "title": "External shock → exporters",
+   "detail": "A possible US duty rise to {{sec301_prop}} and falling unit prices in gems and ceramics would hit US-heavy exporters first [HYPOTHESIS; sources secondary]."
+  }
+ ],
+ "questions": [
+  "What would a lender see first: margin stress, receivable stress or funding stress, and in which cluster?",
+  "Which exposures reprice within 90 days if the MPC hikes again in February?",
+  "How much of recent export and IIP growth is base effect or price rather than volume?",
+  "Which sectors have no current public data, and how should limits be managed there?"
+ ],
+ "invalidation": [
+  {
+   "title": "Policy and liquidity",
+   "detail": "Net LAF absorption recovers, CP/CD fall back, and the MPC pauses with CPI easing."
+  },
+  {
+   "title": "Funding",
+   "detail": "Deposit growth catches up with credit growth for two consecutive reporting dates."
+  },
+  {
+   "title": "Inflation and crude",
+   "detail": "Nov and Dec CPI below 5.5% and crude confirmed below its October average on a primary series."
+  },
+  {
+   "title": "Asset quality",
+   "detail": "Slippage and SMA decline for two quarters in the Dec 2026 and Mar 2027 data."
+  }
+ ],
+ "industryMonitors": [
+  {
+   "title": "Input vs realisation spread",
+   "detail": "WPI input indices against sector output prices for textiles, plastics, ceramics and metals."
+  },
+  {
+   "title": "Payment cycles",
+   "detail": "Receivable ageing and cash-credit utilisation by cluster (not public: Unknown)."
+  },
+  {
+   "title": "Export orders",
+   "detail": "GJEPC and trade data releases; US duty decisions after the 25 Jan 2027 hearing."
+  },
+  {
+   "title": "Funding stress",
+   "detail": "CD/CP spread over repo; WACR vs repo; fortnightly credit–deposit gap."
+  }
+ ],
+ "bankingThemes": [
+  {
+   "theme": "Funding",
+   "title": "Deposit competition and wholesale funding",
+   "what": "Credit grew {{credit_yoy}} vs deposits {{deposit_yoy}} (to 15 Nov) [EVIDENCE: RBI].",
+   "verify": "Peer deposit growth and CD/CP issuance from published bank results (no private information)."
+  },
+  {
+   "theme": "Pricing",
+   "title": "Policy pass-through to lending rates",
+   "what": "WALR on fresh loans rose {{walr_fresh_bp}} in Oct after a 25 bp hike [EVIDENCE: RBI]; a 50 bp hike followed on 4 Dec.",
+   "verify": "November and December WALR in the next RBI data."
+  },
+  {
+   "theme": "Mix",
+   "title": "Credit is shifting toward services and NBFC lending",
+   "what": "Services credit {{services_credit}} vs industry {{industry_credit}}; NBFCs, trade and commercial real estate cited [EVIDENCE: RBI].",
+   "verify": "Whether the shift reflects demand or balance-sheet substitution; repeated evidence needed."
+  },
+  {
+   "theme": "Resilience",
+   "title": "Capital and liquidity buffers",
+   "what": "CRAR {{crar}}, LCR {{lcr}}, GNPA {{gnpa}} (Sep 2026) [EVIDENCE: RBI].",
+   "verify": "Dec 2026 FSR for stress-test results and sector slippages."
+  }
+ ],
+ "unknowns": [
+  "Daily LAF series; MIBOR/OIS curve",
+  "November 2026 CPI (release expected 14 Dec 2026 per a secondary calendar), November trade data (about 15 Dec), December 2026 FSR",
+  "OBICUS round after Q1 FY27; SMA by sector; cash-credit utilisation; cluster-level receivables and exposure",
+  "PPAC Indian Basket crude price (official page is script-rendered; historical report needs a login)",
+  "Brent on 11 Dec from a primary series (conflict unresolved)",
+  "Any Jamnagar brass datapoint after June 2026",
+  "Real estate and solar EPC/infra sector data",
+  "Primary USTR/CBP documents on US duties (only secondary compilations used)"
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-14",
+   "event": "MoSPI: November 2026 CPI",
+   "note": "Per a secondary calendar; verify at MoSPI."
+  },
+  {
+   "date": "2026-12-15",
+   "event": "November 2026 merchandise trade data",
+   "note": "Per the MCIE release calendar."
+  },
+  {
+   "date": "2026-12-18",
+   "event": "RBI MPC minutes",
+   "note": "Per the MCIE release calendar."
+  },
+  {
+   "date": "2026-12-28",
+   "event": "MoSPI: IIP for November 2026",
+   "note": "Per the MCIE release calendar."
+  },
+  {
+   "date": "2026-12-31",
+   "event": "RBI: December 2026 Financial Stability Report; month-end sectoral credit (SIBC)",
+   "note": "Per the MCIE release calendar; date approximate."
+  },
+  {
+   "date": "2027-01-01",
+   "event": "HSBC/S&P Global India Manufacturing PMI (December)",
+   "note": "First working day."
+  },
+  {
+   "date": "2027-01-05",
+   "event": "US Section 301 comment deadline",
+   "note": "Per a secondary compilation."
+  },
+  {
+   "date": "2027-01-25",
+   "event": "US Section 301 hearing",
+   "note": "Per a secondary compilation."
+  },
+  {
+   "date": "2027-02-05",
+   "event": "RBI MPC decision",
+   "note": "Per the RBI schedule."
+  },
+  {
+   "date": "2027-02-27",
+   "event": "Q3 FY27 GDP first estimate",
+   "note": "End-February, per the MCIE release calendar; date approximate."
+  }
+ ]
+}
