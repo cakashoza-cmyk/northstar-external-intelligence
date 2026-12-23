@@ -1,6 +1,6 @@
 {
  "_doc": "Hand-verified indicators. Each was checked against the cited release on the 'verified' date. Update when a new release lands (see 'next'). The refresh script never invents or overwrites these; it only flags REVIEW DUE when a release date has passed.",
- "verified": "2026-12-12",
+ "verified": "2026-12-23",
  "indicators": [
   {
    "id": "repo_mpc",
@@ -592,27 +592,27 @@
   },
   {
    "id": "food_cpi",
-   "label": "CPI food inflation, Oct 2026",
-   "value": 8.94,
+   "label": "CPI food inflation, Nov 2026",
+   "value": 9.04,
    "unit": "%",
-   "display": "8.94%",
-   "obs": "2026-10",
-   "src": "S8",
+   "display": "9.04%",
+   "obs": "2026-11",
+   "src": "S28",
    "group": "inflation",
-   "next": "2026-12-14",
-   "note": "Secondary copy of the MoSPI release."
+   "next": "2027-01-12",
+   "note": "MoSPI provisional CPI (base 2024=100), 14 Dec 2026; headline CPI 6.17% (Oct 6.09%, 2nd straight month above 6% RBI ceiling)."
   },
   {
    "id": "core_cpi",
-   "label": "Core CPI inflation, Oct 2026",
-   "value": 4.5,
+   "label": "Core CPI inflation, Nov 2026",
+   "value": 4.52,
    "unit": "%",
-   "display": "4.5%",
-   "obs": "2026-10",
-   "src": "S8",
+   "display": "4.52%",
+   "obs": "2026-11",
+   "src": "S29",
    "group": "inflation",
-   "next": "2026-12-14",
-   "note": "Secondary copy of the MoSPI release."
+   "next": "2027-01-12",
+   "note": "Calculated from MoSPI CPI 2024=100 item indices ex food & fuel (IndiaInflation; 4.14% ex jewellery). MoSPI publishes no official core rate."
   },
   {
    "id": "fx_reserves",
@@ -648,15 +648,15 @@
   },
   {
    "id": "exports_oct",
-   "label": "Merchandise exports, Oct 2026",
-   "value": 49.47,
+   "label": "Merchandise exports, Nov 2026",
+   "value": 42.08,
    "unit": "US$ bn",
-   "display": "US$49.47 bn",
-   "obs": "2026-10",
-   "src": "S15",
+   "display": "US$42.08 bn",
+   "obs": "2026-11",
+   "src": "S30",
    "group": "external",
-   "next": "2026-12-15",
-   "note": "GTRI analysis via ET (secondary); +45.1% y/y, price-driven and concentrated in five sectors."
+   "next": "2027-01-15",
+   "note": "Commerce Ministry release 14 Dec 2026; +11.20% y/y (Oct US$49.47 bn); imports US$91.71 bn (+45.64% y/y), record US$49.63 bn merchandise trade deficit."
   },
   {
    "id": "gj_exports_oct",

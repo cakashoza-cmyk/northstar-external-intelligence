@@ -2,7 +2,7 @@
  "agri_credit": {
   "display": "17.6%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "agri_credit",
   "kind": "manual",
@@ -24,7 +24,7 @@
  "agri_gva_q2": {
   "display": "2.1%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "agri_gva_q2",
   "kind": "manual",
@@ -46,7 +46,7 @@
  "brent_eia": {
   "display": "US$83.33/bbl",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "crude",
   "id": "brent_eia",
   "kind": "auto",
@@ -65,7 +65,7 @@
  "brent_nov_avg": {
   "display": "US$95.66/bbl",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "crude",
   "id": "brent_nov_avg",
   "kind": "auto",
@@ -84,7 +84,7 @@
  "brent_oct_avg": {
   "display": "US$123.93/bbl",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "crude",
   "id": "brent_oct_avg",
   "kind": "auto",
@@ -103,7 +103,7 @@
  "brent_press": {
   "display": "below US$85",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "crude",
   "id": "brent_press",
   "kind": "manual",
@@ -125,7 +125,7 @@
  "cad_q2": {
   "display": "2.0% of GDP",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "cad_q2",
   "kind": "manual",
@@ -145,15 +145,15 @@
   "value": 2
  },
  "call_range": {
-  "display": "4.80% - 6.20%",
+  "display": "4.80% - 6.35%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "liquidity",
   "id": "call_range",
   "kind": "auto",
   "label": "Call money rate range",
   "note": null,
-  "obs": "2026-12-21",
+  "obs": "2026-12-22",
   "obs_label": null,
   "source": "RBI website homepage",
   "source_type": "primary",
@@ -166,7 +166,7 @@
  "cd3m": {
   "display": "7.33%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "cd3m",
   "kind": "manual",
@@ -188,7 +188,7 @@
  "cd3m_prev": {
   "display": "6.34%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "cd3m_prev",
   "kind": "manual",
@@ -210,7 +210,7 @@
  "cd_gap_bp": {
   "display": "290 bp",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "cd_gap_bp",
   "kind": "manual",
@@ -232,7 +232,7 @@
  "cd_gap_prev_bp": {
   "display": "118 bp",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "cd_gap_prev_bp",
   "kind": "manual",
@@ -254,7 +254,7 @@
  "constr_gva_q2": {
   "display": "9.8%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "constr_gva_q2",
   "kind": "manual",
@@ -274,31 +274,31 @@
   "value": 9.8
  },
  "core_cpi": {
-  "display": "4.5%",
+  "display": "4.52%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "inflation",
   "id": "core_cpi",
   "kind": "manual",
-  "label": "Core CPI inflation, Oct 2026",
-  "next": "2026-12-14",
-  "note": "Secondary copy of the MoSPI release. Next release was expected 14 Dec 2026 — verify and update ops/manual.json.",
-  "obs": "2026-10",
+  "label": "Core CPI inflation, Nov 2026",
+  "next": "2027-01-12",
+  "note": "Calculated from MoSPI CPI 2024=100 item indices ex food & fuel (IndiaInflation; 4.14% ex jewellery). MoSPI publishes no official core rate.",
+  "obs": "2026-11",
   "obs_label": null,
-  "published": "2026-11-12",
-  "source": "MoSPI CPI Oct 2026 (via RBI/secondary)",
-  "source_type": "primary via secondary copy",
-  "src": "S8",
+  "published": "2026-12-14",
+  "source": "IndiaInflation (MoSPI 2024=100 item indices)",
+  "source_type": "primary-derived",
+  "src": "S29",
   "stale_since": null,
-  "status": "review_due",
+  "status": "manual",
   "unit": "%",
-  "url": "https://www.caclubindia.com/share_files/mospi-releases-october-2026-cpi-data-85815.asp",
-  "value": 4.5
+  "url": "https://indiainflation.com/learn/core-inflation",
+  "value": 4.52
  },
  "cp3m": {
   "display": "7.70%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "cp3m",
   "kind": "manual",
@@ -320,7 +320,7 @@
  "cp3m_prev": {
   "display": "6.74%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "cp3m_prev",
   "kind": "manual",
@@ -342,7 +342,7 @@
  "cpi_oecd": {
   "display": "6.09%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "inflation",
   "id": "cpi_oecd",
   "kind": "auto",
@@ -361,7 +361,7 @@
  "cpi_oecd_prev": {
   "display": "5.57%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "inflation",
   "id": "cpi_oecd_prev",
   "kind": "auto",
@@ -380,7 +380,7 @@
  "cpi_sep": {
   "display": "5.5%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "inflation",
   "id": "cpi_sep",
   "kind": "manual",
@@ -402,7 +402,7 @@
  "crar": {
   "display": "17.63%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "crar",
   "kind": "manual",
@@ -424,7 +424,7 @@
  "credit_yoy": {
   "display": "19.31%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "credit_yoy",
   "kind": "manual",
@@ -446,7 +446,7 @@
  "credit_yoy_nov30": {
   "display": "20.3%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "credit_yoy_nov30",
   "kind": "manual",
@@ -468,7 +468,7 @@
  "deposit_yoy": {
   "display": "16.41%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "deposit_yoy",
   "kind": "manual",
@@ -490,7 +490,7 @@
  "deposit_yoy_nov30": {
   "display": "16.8%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "deposit_yoy_nov30",
   "kind": "manual",
@@ -512,7 +512,7 @@
  "dscr_a": {
   "display": "1.41x",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "model",
   "id": "dscr_a",
   "kind": "manual",
@@ -534,7 +534,7 @@
  "dscr_b": {
   "display": "1.37x",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "model",
   "id": "dscr_b",
   "kind": "manual",
@@ -556,7 +556,7 @@
  "dscr_c": {
   "display": "1.05x",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "model",
   "id": "dscr_c",
   "kind": "manual",
@@ -578,7 +578,7 @@
  "dscr_d": {
   "display": "0.90x",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "model",
   "id": "dscr_d",
   "kind": "manual",
@@ -598,31 +598,31 @@
   "value": 0.9
  },
  "exports_oct": {
-  "display": "US$49.47 bn",
+  "display": "US$42.08 bn",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "exports_oct",
   "kind": "manual",
-  "label": "Merchandise exports, Oct 2026",
-  "next": "2026-12-15",
-  "note": "GTRI analysis via ET (secondary); +45.1% y/y, price-driven and concentrated in five sectors. Next release was expected 15 Dec 2026 — verify and update ops/manual.json.",
-  "obs": "2026-10",
+  "label": "Merchandise exports, Nov 2026",
+  "next": "2027-01-15",
+  "note": "Commerce Ministry release 14 Dec 2026; +11.20% y/y (Oct US$49.47 bn); imports US$91.71 bn (+45.64% y/y), record US$49.63 bn merchandise trade deficit.",
+  "obs": "2026-11",
   "obs_label": null,
-  "published": "2026-11-14",
-  "source": "GTRI via ET - Oct exports",
-  "source_type": "secondary",
-  "src": "S15",
+  "published": "2026-12-14",
+  "source": "Ministry of Commerce Foreign Trade Release Nov 2026",
+  "source_type": "primary",
+  "src": "S30",
   "stale_since": null,
-  "status": "review_due",
+  "status": "manual",
   "unit": "US$ bn",
-  "url": "https://m.economictimes.com/news/economy/foreign-trade/five-sectors-account-for-83-of-indias-record-october-merchandise-export-surge-report/articleshow/135822055.cms",
-  "value": 49.47
+  "url": "http://www.commerce.gov.in/ministryofcommerce/node/5325",
+  "value": 42.08
  },
  "fada_retail": {
   "display": "41.7 lakh",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "fada_retail",
   "kind": "manual",
@@ -642,31 +642,31 @@
   "value": 41.7
  },
  "food_cpi": {
-  "display": "8.94%",
+  "display": "9.04%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "inflation",
   "id": "food_cpi",
   "kind": "manual",
-  "label": "CPI food inflation, Oct 2026",
-  "next": "2026-12-14",
-  "note": "Secondary copy of the MoSPI release. Next release was expected 14 Dec 2026 — verify and update ops/manual.json.",
-  "obs": "2026-10",
+  "label": "CPI food inflation, Nov 2026",
+  "next": "2027-01-12",
+  "note": "MoSPI provisional CPI (base 2024=100), 14 Dec 2026; headline CPI 6.17% (Oct 6.09%, 2nd straight month above 6% RBI ceiling).",
+  "obs": "2026-11",
   "obs_label": null,
-  "published": "2026-11-12",
-  "source": "MoSPI CPI Oct 2026 (via RBI/secondary)",
+  "published": "2026-12-14",
+  "source": "MoSPI CPI Nov 2026 (via Business Standard)",
   "source_type": "primary via secondary copy",
-  "src": "S8",
+  "src": "S28",
   "stale_since": null,
-  "status": "review_due",
+  "status": "manual",
   "unit": "%",
-  "url": "https://www.caclubindia.com/share_files/mospi-releases-october-2026-cpi-data-85815.asp",
-  "value": 8.94
+  "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+  "value": 9.04
  },
  "freight_ppi": {
   "display": "+45.9%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "freight_ppi",
   "kind": "auto",
@@ -685,7 +685,7 @@
  "fx_reserves": {
   "display": "US$699.4 bn",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "fx_reserves",
   "kind": "manual",
@@ -707,7 +707,7 @@
  "gdp_q2": {
   "display": "7.9%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "gdp_q2",
   "kind": "manual",
@@ -729,7 +729,7 @@
  "gfcf_q2": {
   "display": "10.4%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "gfcf_q2",
   "kind": "manual",
@@ -751,7 +751,7 @@
  "gj_exports_oct": {
   "display": "US$2.92 bn",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "gj_exports_oct",
   "kind": "manual",
@@ -773,7 +773,7 @@
  "gnpa": {
   "display": "1.52%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "gnpa",
   "kind": "manual",
@@ -795,7 +795,7 @@
  "gnpa_fsr": {
   "display": "1.8%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "gnpa_fsr",
   "kind": "manual",
@@ -817,7 +817,7 @@
  "gnpa_fsr_adv": {
   "display": "3.8%–4.1%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "gnpa_fsr_adv",
   "kind": "manual",
@@ -839,7 +839,7 @@
  "gnpa_fsr_base": {
   "display": "1.9%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "gnpa_fsr_base",
   "kind": "manual",
@@ -861,7 +861,7 @@
  "gnpa_prev": {
   "display": "2.05%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "gnpa_prev",
   "kind": "manual",
@@ -883,7 +883,7 @@
  "gsec_2036": {
   "display": "7.26%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "liquidity",
   "id": "gsec_2036",
   "kind": "auto",
@@ -902,7 +902,7 @@
  "gva_q2": {
   "display": "7.8%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "gva_q2",
   "kind": "manual",
@@ -924,7 +924,7 @@
  "hike_bp": {
   "display": "+50 bp",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "policy",
   "id": "hike_bp",
   "kind": "manual",
@@ -946,7 +946,7 @@
  "iip": {
   "display": "13.2%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "growth",
   "id": "iip",
   "kind": "auto",
@@ -965,7 +965,7 @@
  "iip_base": {
   "display": "−0.9%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "iip_base",
   "kind": "manual",
@@ -987,7 +987,7 @@
  "industry_credit": {
   "display": "18.1%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "industry_credit",
   "kind": "manual",
@@ -1009,7 +1009,7 @@
  "jamnagar_exp": {
   "display": "about −30%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "cluster",
   "id": "jamnagar_exp",
   "kind": "manual",
@@ -1031,7 +1031,7 @@
  "laf_nov": {
   "display": "₹1.1 lakh crore",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "laf_nov",
   "kind": "manual",
@@ -1053,7 +1053,7 @@
  "laf_oct": {
   "display": "₹2.4 lakh crore",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "laf_oct",
   "kind": "manual",
@@ -1075,7 +1075,7 @@
  "lcr": {
   "display": "132.20%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "lcr",
   "kind": "manual",
@@ -1097,7 +1097,7 @@
  "lgd_polished": {
   "display": "US$170.5 mn (Oct 2025: 94.2)",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "cluster",
   "id": "lgd_polished",
   "kind": "manual",
@@ -1119,7 +1119,7 @@
  "lng_asia": {
   "display": "+57.5%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "lng_asia",
   "kind": "auto",
@@ -1138,7 +1138,7 @@
  "mfg_gva_q2": {
   "display": "9.3%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "mfg_gva_q2",
   "kind": "manual",
@@ -1160,7 +1160,7 @@
  "mining_gva_q2": {
   "display": "−5.2%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "mining_gva_q2",
   "kind": "manual",
@@ -1182,7 +1182,7 @@
  "morbi_price": {
   "display": "Morbi 25–30% vs branded 12–13%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "cluster",
   "id": "morbi_price",
   "kind": "manual",
@@ -1204,7 +1204,7 @@
  "morbi_units": {
   "display": "~40%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "cluster",
   "id": "morbi_units",
   "kind": "manual",
@@ -1226,7 +1226,7 @@
  "msf": {
   "display": "6.25%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "policy",
   "id": "msf",
   "kind": "manual",
@@ -1248,7 +1248,7 @@
  "nnpa": {
   "display": "0.34%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "nnpa",
   "kind": "manual",
@@ -1270,7 +1270,7 @@
  "nonferrous": {
   "display": "+22.5%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "nonferrous",
   "kind": "auto",
@@ -1289,7 +1289,7 @@
  "nonfood_credit": {
   "display": "19.3%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "nonfood_credit",
   "kind": "manual",
@@ -1311,7 +1311,7 @@
  "personal_credit": {
   "display": "15.1%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "personal_credit",
   "kind": "manual",
@@ -1333,7 +1333,7 @@
  "pmi_mfg": {
   "display": "55.7",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "pmi_mfg",
   "kind": "manual",
@@ -1355,7 +1355,7 @@
  "pmi_prev": {
   "display": "54.7",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "pmi_prev",
   "kind": "manual",
@@ -1377,7 +1377,7 @@
  "power_peak": {
   "display": "235.5 GW",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "power_peak",
   "kind": "manual",
@@ -1399,7 +1399,7 @@
  "rabi_sowing": {
   "display": "−8.6%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "rabi_sowing",
   "kind": "manual",
@@ -1421,7 +1421,7 @@
  "rbi_brent_nov": {
   "display": "about −12%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "crude",
   "id": "rbi_brent_nov",
   "kind": "manual",
@@ -1443,7 +1443,7 @@
  "rbi_cpi_fy27": {
   "display": "5.3%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "inflation",
   "id": "rbi_cpi_fy27",
   "kind": "manual",
@@ -1465,7 +1465,7 @@
  "rbi_cpi_q3": {
   "display": "6.3%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "inflation",
   "id": "rbi_cpi_q3",
   "kind": "manual",
@@ -1487,7 +1487,7 @@
  "rbi_cpi_q4": {
   "display": "6.1%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "inflation",
   "id": "rbi_cpi_q4",
   "kind": "manual",
@@ -1509,7 +1509,7 @@
  "rbi_gdp_fy27": {
   "display": "7.5%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "rbi_gdp_fy27",
   "kind": "manual",
@@ -1531,7 +1531,7 @@
  "rbi_gdp_q3": {
   "display": "7.5%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "rbi_gdp_q3",
   "kind": "manual",
@@ -1553,7 +1553,7 @@
  "rbi_gdp_q4": {
   "display": "7.1%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "rbi_gdp_q4",
   "kind": "manual",
@@ -1575,7 +1575,7 @@
  "regime_engine": {
   "display": "Stagflation (confirmed)",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "model",
   "id": "regime_engine",
   "kind": "manual",
@@ -1597,7 +1597,7 @@
  "repo_live": {
   "display": "6.00%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "policy",
   "id": "repo_live",
   "kind": "auto",
@@ -1616,7 +1616,7 @@
  "repo_mpc": {
   "display": "6.00%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "policy",
   "id": "repo_mpc",
   "kind": "manual",
@@ -1638,7 +1638,7 @@
  "repo_prev": {
   "display": "5.50%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "policy",
   "id": "repo_prev",
   "kind": "manual",
@@ -1660,7 +1660,7 @@
  "sdf": {
   "display": "5.75%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "policy",
   "id": "sdf",
   "kind": "manual",
@@ -1682,7 +1682,7 @@
  "sdf_live": {
   "display": "5.75%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "policy",
   "id": "sdf_live",
   "kind": "auto",
@@ -1701,7 +1701,7 @@
  "sec301_now": {
   "display": "10%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "sec301_now",
   "kind": "manual",
@@ -1723,7 +1723,7 @@
  "sec301_prop": {
   "display": "up to 25%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "external",
   "id": "sec301_prop",
   "kind": "manual",
@@ -1745,7 +1745,7 @@
  "services_credit": {
   "display": "24.3%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "services_credit",
   "kind": "manual",
@@ -1767,7 +1767,7 @@
  "slippage_fsr": {
   "display": "1.2%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "assetq",
   "id": "slippage_fsr",
   "kind": "manual",
@@ -1789,7 +1789,7 @@
  "tb182": {
   "display": "6.64%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "liquidity",
   "id": "tb182",
   "kind": "auto",
@@ -1808,7 +1808,7 @@
  "tb364": {
   "display": "6.73%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "liquidity",
   "id": "tb364",
   "kind": "auto",
@@ -1827,7 +1827,7 @@
  "tb3m": {
   "display": "5.80%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "tb3m",
   "kind": "manual",
@@ -1849,7 +1849,7 @@
  "tb91": {
   "display": "6.13%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "liquidity",
   "id": "tb91",
   "kind": "auto",
@@ -1868,7 +1868,7 @@
  "unemp": {
   "display": "4.9%",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "growth",
   "id": "unemp",
   "kind": "manual",
@@ -1890,7 +1890,7 @@
  "us10y": {
   "display": "5.02%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "external",
   "id": "us10y",
   "kind": "auto",
@@ -1909,7 +1909,7 @@
  "usd_broad": {
   "display": "125.88",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "external",
   "id": "usd_broad",
   "kind": "auto",
@@ -1928,7 +1928,7 @@
  "usdinr": {
   "display": "₹92.80",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "external",
   "id": "usdinr",
   "kind": "auto",
@@ -1947,7 +1947,7 @@
  "vix": {
   "display": "17.00",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "external",
   "id": "vix",
   "kind": "auto",
@@ -1966,7 +1966,7 @@
  "wacr_spread": {
   "display": "+10 bp",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "liquidity",
   "id": "wacr_spread",
   "kind": "manual",
@@ -1988,7 +1988,7 @@
  "walr_fresh_bp": {
   "display": "+12 bp",
   "error": null,
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-23",
   "group": "credit",
   "id": "walr_fresh_bp",
   "kind": "manual",
@@ -2010,7 +2010,7 @@
  "wpi_coal": {
   "display": "+8.4%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "wpi_coal",
   "kind": "auto",
@@ -2029,7 +2029,7 @@
  "wpi_cotton": {
   "display": "+28.8%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "wpi_cotton",
   "kind": "auto",
@@ -2048,7 +2048,7 @@
  "wpi_polyester": {
   "display": "+27.8%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "wpi_polyester",
   "kind": "auto",
@@ -2067,7 +2067,7 @@
  "wpi_polymers": {
   "display": "+42.1%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "wpi_polymers",
   "kind": "auto",
@@ -2086,7 +2086,7 @@
  "wpi_steel": {
   "display": "+22.3%",
   "error": null,
-  "fetched_at": "2026-12-23T08:00:12+05:30",
+  "fetched_at": "2026-12-23T10:11:45+05:30",
   "group": "cost",
   "id": "wpi_steel",
   "kind": "auto",

@@ -111,8 +111,8 @@
      "ind": "cpi_oecd"
     },
     {
-     "text": "[EVIDENCE] Oct 2026 details (secondary copy of the MoSPI release): food {{food_cpi}}; core {{core_cpi}}; Sep 2026 headline {{cpi_sep}}.",
-     "src": "S8",
+     "text": "[EVIDENCE] Nov 2026 provisional MoSPI release (14 Dec): headline CPI 6.17% (2nd straight month above 6% ceiling); food {{food_cpi}}; core {{core_cpi}} (derived ex food & fuel); Sep headline {{cpi_sep}}.",
+     "src": "S28",
      "ind": "food_cpi"
     },
     {
@@ -455,8 +455,8 @@
      "ind": "sec301_prop"
     },
     {
-     "text": "[EVIDENCE — SECONDARY] GTRI via ET (14 Nov): Oct exports {{exports_oct}}, +45.1% y/y, concentrated in five sectors and price-driven.",
-     "src": "S15",
+     "text": "[EVIDENCE] Commerce Ministry (14 Dec): Nov merchandise exports {{exports_oct}} (+11.2% y/y, down from US$49.47 bn in Oct); imports surged 45.6% to US$91.71 bn, widening the merchandise trade deficit to a record US$49.63 bn.",
+     "src": "S30",
      "ind": "exports_oct"
     }
    ],
